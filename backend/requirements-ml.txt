@@ -1,0 +1,6 @@
+# Only for ml/train_distilbert.py (not needed by the web service)
+-r requirements.txt
+torch
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33

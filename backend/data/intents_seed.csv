@@ -1,0 +1,289 @@
+text,intent,origin,split
+What are the entry requirements for Computer Science?,admission_requirements,paraphrase,train
+What is the cut-off point for medicine at KNUST?,admission_requirements,paraphrase,test
+Can I get admission with D7 in core maths?,admission_requirements,paraphrase,train
+What aggregate do I need for engineering?,admission_requirements,paraphrase,validation
+What are the requirements for mature students?,admission_requirements,paraphrase,train
+Do I need elective physics to study architecture?,admission_requirements,paraphrase,test
+Which WASSCE subjects are required for nursing?,admission_requirements,paraphrase,train
+Can HND holders apply for top-up degrees?,admission_requirements,paraphrase,train
+What grades does an international student need to be admitted?,admission_requirements,paraphrase,train
+Is aggregate 12 enough for pharmacy?,admission_requirements,paraphrase,validation
+what is the cutoff for biochemistry last year,admission_requirements,paraphrase,train
+minimum requirements for undergraduate admission,admission_requirements,paraphrase,test
+Can I use A-Level results to apply?,admission_requirements,paraphrase,train
+Are there special requirements for postgraduate admission?,admission_requirements,paraphrase,train
+What do I need to qualify for a masters programme?,admission_requirements,paraphrase,train
+Will KNUST accept my results if I resat core English?,admission_requirements,paraphrase,train
+cut off point for law,admission_requirements,paraphrase,train
+Do I need credit passes in six subjects?,admission_requirements,paraphrase,validation
+What are the age requirements for mature entry?,admission_requirements,paraphrase,train
+Can I combine results from two WASSCE sittings?,admission_requirements,paraphrase,train
+What is required to study actuarial science?,admission_requirements,paraphrase,test
+requirements for diploma programmes,admission_requirements,paraphrase,train
+How do I apply to KNUST?,application_procedure,paraphrase,test
+Where can I buy the admission e-voucher?,application_procedure,paraphrase,train
+How much is the application form?,application_procedure,paraphrase,train
+When is the deadline for undergraduate applications?,application_procedure,paraphrase,train
+How do I fill the online application form?,application_procedure,paraphrase,train
+Can I apply without the voucher?,application_procedure,paraphrase,train
+What documents should I upload when applying?,application_procedure,paraphrase,validation
+How do international students apply?,application_procedure,paraphrase,train
+"I made a mistake on my application, how can I correct it?",application_procedure,paraphrase,validation
+How many programmes can I choose on the form?,application_procedure,paraphrase,train
+Is the application portal open now?,application_procedure,paraphrase,train
+how to apply for postgraduate studies,application_procedure,paraphrase,train
+Where do I submit my application form?,application_procedure,paraphrase,test
+Can I pay for the application with mobile money?,application_procedure,paraphrase,train
+How do I check the status of my application?,application_procedure,paraphrase,validation
+When does the admission portal close?,application_procedure,paraphrase,train
+steps to apply for undergraduate admission,application_procedure,paraphrase,train
+What is the application fee for foreign students?,application_procedure,paraphrase,train
+Do I need to send hard copies of my certificates?,application_procedure,paraphrase,train
+How do I get my application PIN?,application_procedure,paraphrase,train
+How do I apply as a mature student?,application_procedure,paraphrase,test
+the portal is not accepting my voucher serial,application_procedure,paraphrase,test
+What programmes does KNUST offer?,programmes,paraphrase,test
+Does KNUST offer computer engineering?,programmes,paraphrase,test
+Which courses are in the College of Science?,programmes,paraphrase,test
+Is there a distance learning programme?,programmes,paraphrase,train
+How long is the BSc Nursing programme?,programmes,paraphrase,validation
+Does KNUST have a law faculty?,programmes,paraphrase,train
+List of programmes in the College of Engineering,programmes,paraphrase,train
+Can I study a part-time degree?,programmes,paraphrase,validation
+What masters programmes are available in computer science?,programmes,paraphrase,train
+Is medicine a six year course?,programmes,paraphrase,train
+Does KNUST offer data science?,programmes,paraphrase,train
+what courses can i do with general arts,programmes,paraphrase,train
+Which programmes are offered at the Obuasi campus?,programmes,paraphrase,train
+Is there a PhD in chemistry?,programmes,paraphrase,train
+What is the difference between computer science and computer engineering?,programmes,paraphrase,train
+Can I change my programme after admission?,programmes,paraphrase,train
+What sandwich programmes are available?,programmes,paraphrase,validation
+programmes in the college of health sciences,programmes,paraphrase,train
+Does KNUST offer aviation programmes?,programmes,paraphrase,train
+Are there evening programmes?,programmes,paraphrase,train
+How much are the school fees for first year?,fees_payments,paraphrase,test
+What are the fees for Computer Science?,fees_payments,paraphrase,train
+How do I pay my fees?,fees_payments,paraphrase,test
+Can I pay fees in instalments?,fees_payments,paraphrase,train
+What is the fee for international students?,fees_payments,paraphrase,validation
+Which banks accept KNUST fee payments?,fees_payments,paraphrase,train
+When is the deadline for paying fees?,fees_payments,paraphrase,train
+What happens if I don't pay my fees on time?,fees_payments,paraphrase,train
+How much are residential fees?,fees_payments,paraphrase,train
+Can I pay fees with mobile money?,fees_payments,paraphrase,train
+how much is the academic facility user fee,fees_payments,paraphrase,train
+Do continuing students pay the same fees as freshers?,fees_payments,paraphrase,train
+Where can I see the fee schedule?,fees_payments,paraphrase,train
+I paid my fees but it is not showing on the portal,fees_payments,paraphrase,test
+How do I get a refund of overpaid fees?,fees_payments,paraphrase,validation
+fees for fee-paying students,fees_payments,paraphrase,train
+How much do postgraduate students pay?,fees_payments,paraphrase,train
+What is included in the school fees?,fees_payments,paraphrase,train
+Is there a late payment penalty?,fees_payments,paraphrase,train
+fee structure for 2026/2027,fees_payments,paraphrase,train
+Do I pay SRC dues separately?,fees_payments,paraphrase,validation
+Are there scholarships for first year students?,scholarships_financial_aid,paraphrase,train
+How do I apply for a scholarship?,scholarships_financial_aid,paraphrase,train
+Does KNUST offer financial aid?,scholarships_financial_aid,paraphrase,test
+What is the Students Financial Support Office?,scholarships_financial_aid,paraphrase,test
+Can I get a bursary for needy students?,scholarships_financial_aid,paraphrase,train
+Is there a scholarship for women in engineering?,scholarships_financial_aid,paraphrase,train
+How do I apply for the student loan?,scholarships_financial_aid,paraphrase,train
+Who qualifies for the KNUST needy student scholarship?,scholarships_financial_aid,paraphrase,train
+scholarships for international students,scholarships_financial_aid,paraphrase,train
+When is the deadline for scholarship applications?,scholarships_financial_aid,paraphrase,train
+Does the Mastercard Foundation sponsor KNUST students?,scholarships_financial_aid,paraphrase,train
+How can I get support to pay my fees?,scholarships_financial_aid,paraphrase,train
+Are there scholarships for postgraduate students?,scholarships_financial_aid,paraphrase,train
+What is the GETFund scholarship?,scholarships_financial_aid,paraphrase,train
+Can I work on campus to support myself?,scholarships_financial_aid,paraphrase,test
+financial assistance for brilliant but needy students,scholarships_financial_aid,paraphrase,validation
+How do I renew my scholarship?,scholarships_financial_aid,paraphrase,validation
+Where is the financial aid office?,scholarships_financial_aid,paraphrase,train
+Are there departmental scholarships?,scholarships_financial_aid,paraphrase,validation
+Can I get a fee waiver?,scholarships_financial_aid,paraphrase,train
+How do I check my admission status?,admission_letters_acceptance,paraphrase,train
+When will admission letters be released?,admission_letters_acceptance,paraphrase,train
+How do I print my admission letter?,admission_letters_acceptance,paraphrase,train
+How do I accept my offer of admission?,admission_letters_acceptance,paraphrase,validation
+"I have been admitted, what should I do next?",admission_letters_acceptance,paraphrase,test
+Where can I download my admission letter?,admission_letters_acceptance,paraphrase,train
+My admission letter has the wrong name,admission_letters_acceptance,paraphrase,train
+Can I defer my admission?,admission_letters_acceptance,paraphrase,train
+What is the deadline to accept my admission?,admission_letters_acceptance,paraphrase,validation
+I was offered a different programme from what I chose,admission_letters_acceptance,paraphrase,test
+how to check if i have been admitted,admission_letters_acceptance,paraphrase,train
+Have the admission lists been released?,admission_letters_acceptance,paraphrase,train
+Can I reject the offer and reapply next year?,admission_letters_acceptance,paraphrase,train
+"I lost my admission letter, how can I get another one?",admission_letters_acceptance,paraphrase,test
+Is there an acceptance fee?,admission_letters_acceptance,paraphrase,train
+Why have I not received my admission letter?,admission_letters_acceptance,paraphrase,train
+How do I know my admission is genuine?,admission_letters_acceptance,paraphrase,train
+Can I appeal if I was not admitted?,admission_letters_acceptance,paraphrase,validation
+admission status check portal,admission_letters_acceptance,paraphrase,train
+What does conditional admission mean?,admission_letters_acceptance,paraphrase,train
+How do I register my courses?,registration_orientation,paraphrase,train
+When does registration start for freshers?,registration_orientation,paraphrase,train
+When is orientation for first year students?,registration_orientation,paraphrase,train
+What documents do I need for registration?,registration_orientation,paraphrase,test
+When should freshers arrive on campus?,registration_orientation,paraphrase,train
+How do I get my student ID card?,registration_orientation,paraphrase,validation
+What is the medical examination for freshers?,registration_orientation,paraphrase,train
+"I missed registration, what should I do?",registration_orientation,paraphrase,test
+How do I add or drop a course?,registration_orientation,paraphrase,train
+Is there late registration?,registration_orientation,paraphrase,train
+what happens during orientation week,registration_orientation,paraphrase,validation
+When is matriculation?,registration_orientation,paraphrase,test
+How do I get my index number?,registration_orientation,paraphrase,train
+How do I register online?,registration_orientation,paraphrase,train
+Where do I submit my documents for verification?,registration_orientation,paraphrase,train
+Do continuing students need to register every semester?,registration_orientation,paraphrase,train
+How do I defer a semester?,registration_orientation,paraphrase,validation
+freshers reporting date,registration_orientation,paraphrase,train
+Can I register without paying full fees?,registration_orientation,paraphrase,train
+Where do I do my freshers medicals?,registration_orientation,paraphrase,train
+What should I bring when reporting to campus?,registration_orientation,paraphrase,validation
+How do I get accommodation on campus?,accommodation_halls,paraphrase,train
+Which hall will I be assigned to?,accommodation_halls,paraphrase,train
+How much does it cost to stay in a hall?,accommodation_halls,paraphrase,train
+Are there hostels near KNUST?,accommodation_halls,paraphrase,train
+How do I apply for hall residence?,accommodation_halls,paraphrase,train
+Can first years stay outside campus?,accommodation_halls,paraphrase,train
+Which halls are for female students?,accommodation_halls,paraphrase,train
+What is the difference between halls and hostels?,accommodation_halls,paraphrase,train
+How do I change my hall?,accommodation_halls,paraphrase,train
+Are rooms allocated by balloting?,accommodation_halls,paraphrase,validation
+can i choose my roommate,accommodation_halls,paraphrase,train
+Is accommodation guaranteed for freshers?,accommodation_halls,paraphrase,validation
+Where can I find affordable hostels?,accommodation_halls,paraphrase,train
+When do halls open for students?,accommodation_halls,paraphrase,validation
+What items are not allowed in the halls?,accommodation_halls,paraphrase,test
+How many students share a room?,accommodation_halls,paraphrase,test
+Is there accommodation for postgraduate students?,accommodation_halls,paraphrase,test
+accommodation for international students,accommodation_halls,paraphrase,train
+Can I stay on campus during vacation?,accommodation_halls,paraphrase,train
+How do I pay for my hall accommodation?,accommodation_halls,paraphrase,train
+What is the Unity Hall like?,accommodation_halls,paraphrase,train
+How do I activate my student email?,ict_services,paraphrase,validation
+How do I connect to the campus Wi-Fi?,ict_services,paraphrase,train
+I forgot my student portal password,ict_services,paraphrase,train
+How do I log in to the student portal?,ict_services,paraphrase,train
+What is my KNUST email address?,ict_services,paraphrase,train
+The Wi-Fi is not working in my hall,ict_services,paraphrase,train
+How do I reset my portal password?,ict_services,paraphrase,validation
+How do I access the e-learning platform?,ict_services,paraphrase,train
+Can I get Microsoft Office as a student?,ict_services,paraphrase,train
+Where is the UITS office?,ict_services,paraphrase,train
+how to get eduroam on my phone,ict_services,paraphrase,test
+My portal account is locked,ict_services,paraphrase,test
+How do I access the library e-resources?,ict_services,paraphrase,train
+Who do I contact for IT problems?,ict_services,paraphrase,test
+How do I change my email password?,ict_services,paraphrase,train
+Is there free internet on campus?,ict_services,paraphrase,train
+How do I check my results online?,ict_services,paraphrase,train
+the student portal is not loading,ict_services,paraphrase,train
+How do I set up two-factor authentication?,ict_services,paraphrase,train
+Can I access the portal from outside campus?,ict_services,paraphrase,validation
+When does the semester start?,academic_calendar,paraphrase,train
+When are the end of semester exams?,academic_calendar,paraphrase,train
+When is the next vacation?,academic_calendar,paraphrase,validation
+What is the academic calendar for this year?,academic_calendar,paraphrase,test
+When does second semester begin?,academic_calendar,paraphrase,train
+When is the mid-semester break?,academic_calendar,paraphrase,train
+When do lectures start for freshers?,academic_calendar,paraphrase,train
+When is congregation?,academic_calendar,paraphrase,test
+How long is the semester?,academic_calendar,paraphrase,train
+when do we vacate,academic_calendar,paraphrase,train
+What are the exam dates?,academic_calendar,paraphrase,validation
+Is there a reading week before exams?,academic_calendar,paraphrase,train
+When will results be released?,academic_calendar,paraphrase,train
+When do continuing students resume?,academic_calendar,paraphrase,train
+When is the deadline for course registration?,academic_calendar,paraphrase,train
+academic calendar 2026/2027,academic_calendar,paraphrase,train
+When does the long vacation start?,academic_calendar,paraphrase,validation
+Are there classes on public holidays?,academic_calendar,paraphrase,train
+When is the resit exam period?,academic_calendar,paraphrase,train
+When does the postgraduate semester start?,academic_calendar,paraphrase,test
+Where can I get counselling on campus?,student_support,paraphrase,train
+Is there support for students with disabilities?,student_support,paraphrase,train
+Where is the university hospital?,student_support,paraphrase,validation
+"I am feeling stressed, who can I talk to?",student_support,paraphrase,train
+How do I see a doctor on campus?,student_support,paraphrase,train
+Is there an office for international students?,student_support,paraphrase,train
+What does the Dean of Students do?,student_support,paraphrase,validation
+How do I report harassment?,student_support,paraphrase,train
+Is counselling free for students?,student_support,paraphrase,train
+Does KNUST have a chaplaincy?,student_support,paraphrase,test
+help for students with visual impairment,student_support,paraphrase,train
+What should I do in a medical emergency on campus?,student_support,paraphrase,train
+Is there a career services office?,student_support,paraphrase,train
+Where can I get academic advising?,student_support,paraphrase,train
+Does my fee cover health insurance?,student_support,paraphrase,train
+How do I get support as an international student arriving in Ghana?,student_support,paraphrase,test
+Can I get peer counselling?,student_support,paraphrase,train
+Who helps students with accommodation problems?,student_support,paraphrase,test
+Is there a students' clinic?,student_support,paraphrase,train
+where do i go if i'm sick at night,student_support,paraphrase,validation
+Does KNUST have a sexual harassment policy?,student_support,paraphrase,train
+What is the phone number of the admissions office?,contacts_locations,paraphrase,train
+Where is the Registrar's office?,contacts_locations,paraphrase,train
+How can I contact KNUST?,contacts_locations,paraphrase,train
+What is the email address of the admissions office?,contacts_locations,paraphrase,train
+Where is the Great Hall?,contacts_locations,paraphrase,train
+Where is the Academic Affairs office located?,contacts_locations,paraphrase,train
+How do I contact the International Programmes Office?,contacts_locations,paraphrase,validation
+What is the KNUST postal address?,contacts_locations,paraphrase,test
+Where is the Department of Computer Science?,contacts_locations,paraphrase,test
+Who do I call about my application?,contacts_locations,paraphrase,train
+contact details for the dean of students,contacts_locations,paraphrase,train
+Where is the main library?,contacts_locations,paraphrase,validation
+What is the KNUST GPS address?,contacts_locations,paraphrase,train
+How do I get to KNUST from Accra?,contacts_locations,paraphrase,train
+Where is the Students Financial Support Office?,contacts_locations,paraphrase,train
+What time does the admissions office open?,contacts_locations,paraphrase,train
+Is there a WhatsApp number for enquiries?,contacts_locations,paraphrase,train
+Where is the College of Science?,contacts_locations,paraphrase,train
+phone number for the counselling centre,contacts_locations,paraphrase,validation
+Where can I find a campus map?,contacts_locations,paraphrase,test
+Hi,greetings,paraphrase,train
+Hello,greetings,paraphrase,train
+Hey there,greetings,paraphrase,train
+Good morning,greetings,paraphrase,test
+Good afternoon,greetings,paraphrase,train
+Good evening,greetings,paraphrase,train
+Thank you,greetings,paraphrase,validation
+Thanks a lot,greetings,paraphrase,train
+Bye,greetings,paraphrase,train
+Goodbye,greetings,paraphrase,train
+How are you?,greetings,paraphrase,test
+Who are you?,greetings,paraphrase,train
+What can you do?,greetings,paraphrase,test
+hello uniassist,greetings,paraphrase,train
+thanks for your help,greetings,paraphrase,validation
+ok thanks,greetings,paraphrase,train
+"Hi, I need some help",greetings,paraphrase,train
+What is your name?,greetings,paraphrase,train
+Are you a bot?,greetings,paraphrase,validation
+"nice, thank you",greetings,paraphrase,train
+What is the weather today?,out_of_scope,paraphrase,validation
+Who won the football match yesterday?,out_of_scope,paraphrase,train
+Can you write my assignment for me?,out_of_scope,paraphrase,train
+Tell me a joke,out_of_scope,paraphrase,train
+What is the capital of France?,out_of_scope,paraphrase,train
+How do I cook jollof rice?,out_of_scope,paraphrase,train
+What is the best phone to buy?,out_of_scope,paraphrase,train
+Solve this maths equation for me,out_of_scope,paraphrase,test
+Who is the president of Ghana?,out_of_scope,paraphrase,train
+"Which university is better, Legon or UCC?",out_of_scope,paraphrase,test
+Can you help me with my CV?,out_of_scope,paraphrase,train
+What is the price of bitcoin?,out_of_scope,paraphrase,validation
+Write a poem about love,out_of_scope,paraphrase,train
+How do I lose weight?,out_of_scope,paraphrase,train
+What movies are showing this weekend?,out_of_scope,paraphrase,test
+how do i apply for a passport,out_of_scope,paraphrase,train
+Translate this sentence into French,out_of_scope,paraphrase,train
+What are the admission requirements at the University of Ghana?,out_of_scope,paraphrase,train
+How do I fix my car?,out_of_scope,paraphrase,validation
+Give me the answers to the exam,out_of_scope,paraphrase,train

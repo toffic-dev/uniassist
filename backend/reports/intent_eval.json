@@ -1,0 +1,478 @@
+{
+  "dataset": {
+    "file": "data/intents_seed.csv",
+    "total": 288,
+    "train": 201,
+    "validation": 43,
+    "test": 44
+  },
+  "validation_runs": [
+    {
+      "model": "tfidf_logreg",
+      "C": 0.5,
+      "accuracy": 0.6512,
+      "macro_precision": 0.5774,
+      "macro_recall": 0.6548,
+      "macro_f1": 0.5987,
+      "predict_ms_per_question": 0.145,
+      "train_seconds": 0.18
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 0.5,
+      "accuracy": 0.6279,
+      "macro_precision": 0.6179,
+      "macro_recall": 0.6429,
+      "macro_f1": 0.6148,
+      "predict_ms_per_question": 0.426,
+      "train_seconds": 0.26
+    },
+    {
+      "model": "tfidf_logreg",
+      "C": 1,
+      "accuracy": 0.6512,
+      "macro_precision": 0.5952,
+      "macro_recall": 0.6548,
+      "macro_f1": 0.6089,
+      "predict_ms_per_question": 0.186,
+      "train_seconds": 0.3
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 1,
+      "accuracy": 0.6512,
+      "macro_precision": 0.6369,
+      "macro_recall": 0.6667,
+      "macro_f1": 0.6389,
+      "predict_ms_per_question": 0.447,
+      "train_seconds": 0.28
+    },
+    {
+      "model": "tfidf_logreg",
+      "C": 2,
+      "accuracy": 0.6279,
+      "macro_precision": 0.5905,
+      "macro_recall": 0.6369,
+      "macro_f1": 0.5976,
+      "predict_ms_per_question": 0.17,
+      "train_seconds": 0.39
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 2,
+      "accuracy": 0.6512,
+      "macro_precision": 0.6488,
+      "macro_recall": 0.6667,
+      "macro_f1": 0.6457,
+      "predict_ms_per_question": 0.444,
+      "train_seconds": 0.32
+    },
+    {
+      "model": "tfidf_logreg",
+      "C": 5,
+      "accuracy": 0.6279,
+      "macro_precision": 0.5952,
+      "macro_recall": 0.6369,
+      "macro_f1": 0.6015,
+      "predict_ms_per_question": 0.204,
+      "train_seconds": 0.4
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 5,
+      "accuracy": 0.6744,
+      "macro_precision": 0.6774,
+      "macro_recall": 0.6905,
+      "macro_f1": 0.6738,
+      "predict_ms_per_question": 0.357,
+      "train_seconds": 0.34
+    },
+    {
+      "model": "tfidf_logreg",
+      "C": 10,
+      "accuracy": 0.6047,
+      "macro_precision": 0.5714,
+      "macro_recall": 0.6131,
+      "macro_f1": 0.5777,
+      "predict_ms_per_question": 0.208,
+      "train_seconds": 0.42
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 10,
+      "accuracy": 0.6977,
+      "macro_precision": 0.6952,
+      "macro_recall": 0.7143,
+      "macro_f1": 0.6942,
+      "predict_ms_per_question": 0.41,
+      "train_seconds": 0.33
+    },
+    {
+      "model": "tfidf_logreg",
+      "C": 20,
+      "accuracy": 0.6047,
+      "macro_precision": 0.5714,
+      "macro_recall": 0.6131,
+      "macro_f1": 0.5777,
+      "predict_ms_per_question": 0.192,
+      "train_seconds": 0.41
+    },
+    {
+      "model": "tfidf_linear_svm",
+      "C": 20,
+      "accuracy": 0.6977,
+      "macro_precision": 0.6952,
+      "macro_recall": 0.7143,
+      "macro_f1": 0.6942,
+      "predict_ms_per_question": 0.421,
+      "train_seconds": 0.29
+    }
+  ],
+  "selected": {
+    "model": "tfidf_linear_svm",
+    "C": 10,
+    "accuracy": 0.6977,
+    "macro_precision": 0.6952,
+    "macro_recall": 0.7143,
+    "macro_f1": 0.6942,
+    "predict_ms_per_question": 0.41,
+    "train_seconds": 0.33
+  },
+  "test": {
+    "accuracy": 0.6136,
+    "macro_precision": 0.6119,
+    "macro_recall": 0.6071,
+    "macro_f1": 0.5874,
+    "predict_ms_per_question": 0.262
+  },
+  "per_intent": {
+    "academic_calendar": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.857,
+      "support": 3
+    },
+    "accommodation_halls": {
+      "precision": 0.5,
+      "recall": 0.667,
+      "f1": 0.571,
+      "support": 3
+    },
+    "admission_letters_acceptance": {
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 3
+    },
+    "admission_requirements": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    "application_procedure": {
+      "precision": 0.667,
+      "recall": 0.5,
+      "f1": 0.571,
+      "support": 4
+    },
+    "contacts_locations": {
+      "precision": 0.5,
+      "recall": 0.667,
+      "f1": 0.571,
+      "support": 3
+    },
+    "fees_payments": {
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 3
+    },
+    "greetings": {
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 3
+    },
+    "ict_services": {
+      "precision": 0.25,
+      "recall": 0.333,
+      "f1": 0.286,
+      "support": 3
+    },
+    "out_of_scope": {
+      "precision": 0.4,
+      "recall": 0.667,
+      "f1": 0.5,
+      "support": 3
+    },
+    "programmes": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.667,
+      "support": 3
+    },
+    "registration_orientation": {
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 3
+    },
+    "scholarships_financial_aid": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    "student_support": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "academic_calendar",
+      "accommodation_halls",
+      "admission_letters_acceptance",
+      "admission_requirements",
+      "application_procedure",
+      "contacts_locations",
+      "fees_payments",
+      "greetings",
+      "ict_services",
+      "out_of_scope",
+      "programmes",
+      "registration_orientation",
+      "scholarships_financial_aid",
+      "student_support"
+    ],
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+}
