@@ -68,6 +68,15 @@ The pipeline follows Figures 5 and 6 and Table 6 of the System Design Document
 6. Refer if the model says the passages don't contain the answer, or cites no retrieved passage.
 7. Save the exchange (no user identity) with its citations and latency.
 
+## Campus places and directions
+
+Questions such as "Where is Conti?" are answered from `backend/data/places.json`, which lists campus
+places with the nicknames students use (Conti = Unity Hall, Katanga = University Hall, Indece,
+Queens, Repub, …). The answer gives a short description and a **Google Maps directions** link that
+starts from the user's location. Nicknames in other questions are also expanded to the official name
+before searching. To add a place, add an entry to the JSON file and restart the backend; check that
+its `maps_query` opens the right spot in Google Maps.
+
 ## Machine learning
 
 ```bash

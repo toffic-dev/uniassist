@@ -14,6 +14,8 @@ from sqlalchemy.orm import Session
 
 from ..intents import referral_for
 from ..models import ChatSession, Message, MessageCitation, now
+from ..places import Gazetteer
+from .classifier import Prediction
 from .llm import LLMError, short_id
 
 log = logging.getLogger(__name__)
@@ -53,7 +55,8 @@ class ChatResult:
 
 
 class Pipeline:
-    def __init__(self, classifier, retriever, llm, settings):
+    def __init__(self, classifier, retriever, llm, settings, gazetteer: Gazetteer | None = None):
+        self.gazetteer = gazetteer or Gazetteer()
         self.classifier = classifier
         self.retriever = retriever
         self.llm = llm
@@ -95,9 +98,17 @@ class Pipeline:
         if history and self.is_follow_up(question, history):
             standalone = self.llm.rewrite(question, history)
 
+        # Location questions ("where is Conti?") are answered from the campus places list
+        place = self.gazetteer.location_query(standalone)
+        # Nicknames get their official name added, so retrieval can match official pages
+        standalone = self.gazetteer.expand(standalone)
+
         # Classify the original message for greetings, the standalone question for the topic
         first = self.classifier.predict(question)
-        pred = first if first.intent == "greetings" else self.classifier.predict(standalone)
+        if place is not None:
+            pred = Prediction("contacts_locations", 1.0)
+        else:
+            pred = first if first.intent == "greetings" else self.classifier.predict(standalone)
         user_msg = Message(session_id=sess.session_id, role="user", content=question,
                            intent=pred.intent, intent_confidence=pred.confidence, created_at=now())
         db.add(user_msg)
@@ -118,6 +129,9 @@ class Pipeline:
         def refer(template=REFERRAL_TEXT):
             ref = dict(referral_for(pred.intent), enquiry_form=True)
             return finish("referred", template.format(office=ref["office"]), True, referral=ref)
+
+        if place is not None:
+            return finish("answered", self.gazetteer.answer(place), False, sources=self.gazetteer.sources(place))
 
         th = self.s.intent_threshold
         if pred.intent == "greetings" and pred.confidence >= th:

@@ -1,0 +1,124 @@
+{
+  "_note": "Campus places used for 'where is ...' questions. Aliases are nicknames students use (lower case). 'maps_query' is searched in Google Maps; check each one opens the right place before deployment. Keep descriptions to facts from official sources.",
+  "places": [
+    {
+      "name": "Unity Hall",
+      "aliases": ["conti", "continental hall", "unity hall", "unity"],
+      "kind": "hall of residence",
+      "description": "Unity Hall, popularly called \"Conti\" (it was formerly Continental Hall), is a hall of residence on the KNUST main campus.",
+      "maps_query": "Unity Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "University Hall",
+      "aliases": ["katanga", "university hall"],
+      "kind": "hall of residence",
+      "description": "University Hall, popularly called \"Katanga\", is a hall of residence on the KNUST main campus.",
+      "maps_query": "University Hall Katanga, KNUST, Kumasi"
+    },
+    {
+      "name": "Republic Hall",
+      "aliases": ["repub", "republic hall", "republic"],
+      "kind": "hall of residence",
+      "description": "Republic Hall (\"Repub\") is a hall of residence on the KNUST main campus.",
+      "maps_query": "Republic Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "Independence Hall",
+      "aliases": ["indece", "indy", "independence hall", "independence"],
+      "kind": "hall of residence",
+      "description": "Independence Hall (\"Indece\") is a hall of residence on the KNUST main campus.",
+      "maps_query": "Independence Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "Queen Elizabeth II Hall",
+      "aliases": ["queens", "queens hall", "queen's hall", "queen elizabeth hall", "queen elizabeth ii hall"],
+      "kind": "hall of residence",
+      "description": "Queen Elizabeth II Hall (\"Queens\") is a hall of residence on the KNUST main campus.",
+      "maps_query": "Queen Elizabeth II Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "Africa Hall",
+      "aliases": ["africa hall", "africa"],
+      "kind": "hall of residence",
+      "description": "Africa Hall is a hall of residence on the KNUST main campus.",
+      "maps_query": "Africa Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "Brunei Hostel",
+      "aliases": ["brunei", "brunei hostel"],
+      "kind": "hostel",
+      "description": "Brunei is a student hostel complex at KNUST.",
+      "maps_query": "Brunei Hostel, KNUST, Kumasi"
+    },
+    {
+      "name": "Great Hall",
+      "aliases": ["great hall"],
+      "kind": "venue",
+      "description": "The Great Hall is the University's main hall for congregations and large events.",
+      "maps_query": "Great Hall, KNUST, Kumasi"
+    },
+    {
+      "name": "Prempeh II Library (Main Library)",
+      "aliases": ["main library", "prempeh library", "prempeh ii library", "library", "the library"],
+      "kind": "library",
+      "description": "The Prempeh II Library is the main library of KNUST.",
+      "maps_query": "Prempeh II Library, KNUST, Kumasi"
+    },
+    {
+      "name": "University Hospital",
+      "aliases": ["university hospital", "knust hospital", "hospital", "the hospital", "clinic", "students clinic"],
+      "kind": "health",
+      "description": "The University Hospital provides 24-hour health care to students and staff.",
+      "maps_query": "KNUST University Hospital, Kumasi",
+      "source": {"title": "University Hospital (Registrar's Offices)", "url": "https://reg.knust.edu.gh/allied-units/university-hospital"}
+    },
+    {
+      "name": "Commercial Area",
+      "aliases": ["commercial area", "comm area"],
+      "kind": "area",
+      "description": "The Commercial Area is the campus shopping and services area. The Office of the Dean of Students and the Counselling Centre are located there.",
+      "maps_query": "Commercial Area, KNUST, Kumasi",
+      "source": {"title": "Important Offices (Freshers' Guide)", "url": "https://www.knust.edu.gh/admissions/freshers-guide/important-offices"}
+    },
+    {
+      "name": "Office of the Dean of Students",
+      "aliases": ["dean of students", "dean of students office", "dosa", "dosa office"],
+      "kind": "office",
+      "description": "The Office of the Dean of Students is sited in the Commercial Area of campus.",
+      "maps_query": "Dean of Students Office, Commercial Area, KNUST, Kumasi",
+      "source": {"title": "Important Offices (Freshers' Guide)", "url": "https://www.knust.edu.gh/admissions/freshers-guide/important-offices"}
+    },
+    {
+      "name": "KNUST Counselling Centre",
+      "aliases": ["counselling centre", "counselling center", "counselling unit", "kcc"],
+      "kind": "office",
+      "description": "The KNUST Counselling Centre is in the J. Harper Building, Commercial Area.",
+      "maps_query": "KNUST Counselling Centre, Commercial Area, KNUST, Kumasi",
+      "source": {"title": "KNUST Counselling Center", "url": "https://kcc.knust.edu.gh/"}
+    },
+    {
+      "name": "International Programmes Office",
+      "aliases": ["international programmes office", "ipo", "ipo office"],
+      "kind": "office",
+      "description": "The International Programmes Office supports international and exchange students. Contact: ipo@knust.edu.gh, +233 (0)322 067 479.",
+      "maps_query": "International Programmes Office, KNUST, Kumasi",
+      "source": {"title": "Contact Us - International Programmes Office", "url": "https://ipo.knust.edu.gh/page/contact-us"}
+    },
+    {
+      "name": "University Information Technology Services (UITS)",
+      "aliases": ["uits", "uits office", "it office", "ict office"],
+      "kind": "office",
+      "description": "UITS provides student email, portal and Wi-Fi support.",
+      "maps_query": "UITS, KNUST, Kumasi",
+      "source": {"title": "University Information Technology Services (UITS) home", "url": "https://uits.knust.edu.gh/"}
+    },
+    {
+      "name": "KNUST main campus",
+      "aliases": ["knust", "knust campus", "the campus", "tech", "kwame nkrumah university of science and technology"],
+      "kind": "campus",
+      "description": "KNUST's main campus is in Kumasi, Ghana. Its GhanaPost GPS address is AK-385-1973.",
+      "maps_query": "Kwame Nkrumah University of Science and Technology, Kumasi",
+      "source": {"title": "Contact us", "url": "https://www.knust.edu.gh/about/contacts"}
+    }
+  ]
+}
