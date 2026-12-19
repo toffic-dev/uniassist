@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom'
+import { CrestTile } from '../../components/Brand'
 import { useAuth } from './auth'
 import Login from './Login'
 
@@ -14,26 +15,27 @@ export default function AdminLayout() {
   if (!token) return <Login />
 
   return (
-    <div className="min-h-full bg-slate-100">
-      <header className="border-b border-slate-200 bg-white">
+    <div className="min-h-full bg-stone-100">
+      <header className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-600 text-white shadow-md">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
           <div className="flex items-center gap-2">
-            <div className="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 font-bold text-white" aria-hidden>U</div>
-            <span className="font-semibold">UniAssist dashboard</span>
+            <CrestTile size="sm" />
+            <span className="font-bold tracking-tight">UniAssist <span className="font-medium text-white/70">dashboard</span></span>
           </div>
           <nav className="order-3 flex w-full gap-1 overflow-x-auto sm:order-none sm:w-auto">
             {NAV.map(n => (
               <NavLink key={n.to} to={n.to} end={n.end}
-                       className={({ isActive }) => `whitespace-nowrap rounded-lg px-3 py-1.5 text-sm ${isActive ? 'bg-brand-50 font-medium text-brand-700' : 'text-slate-600 hover:bg-slate-100'}`}>
+                       className={({ isActive }) => `whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm ${isActive ? 'bg-white font-semibold text-brand-700 shadow-sm' : 'text-white/80 hover:bg-white/10 hover:text-white'}`}>
                 {n.label}
               </NavLink>
             ))}
           </nav>
           <div className="ml-auto flex items-center gap-3 text-sm">
-            <span className="hidden text-slate-500 sm:inline">{name}</span>
-            <button onClick={signOut} className="rounded-lg px-3 py-1.5 text-slate-600 hover:bg-slate-100">Sign out</button>
+            <span className="hidden text-white/70 sm:inline">{name}</span>
+            <button onClick={signOut} className="rounded-full px-3.5 py-1.5 ring-1 ring-white/25 hover:bg-white/10">Sign out</button>
           </div>
         </div>
+        <div className="knust-band-dark" />
       </header>
       <main className="mx-auto max-w-6xl px-4 py-6">
         <Outlet />
@@ -44,7 +46,7 @@ export default function AdminLayout() {
 
 export function Card({ title, children, action }: { title?: string; children: React.ReactNode; action?: React.ReactNode }) {
   return (
-    <section className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+    <section className="rounded-3xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
       {(title || action) && (
         <div className="mb-3 flex items-center justify-between gap-2">
           {title && <h2 className="font-semibold text-slate-800">{title}</h2>}

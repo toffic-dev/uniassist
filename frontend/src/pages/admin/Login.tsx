@@ -26,14 +26,13 @@ export default function Login() {
   }
 
   return (
-    <div className="grid min-h-full place-items-center bg-slate-100 p-4">
-      <form onSubmit={submit} className="w-full max-w-sm space-y-4 rounded-2xl bg-white p-8 shadow-sm ring-1 ring-slate-200">
-        <div className="flex items-center gap-3">
-          <div className="grid h-10 w-10 place-items-center rounded-xl bg-brand-600 text-lg font-bold text-white" aria-hidden>U</div>
-          <div>
-            <h1 className="text-lg font-semibold">UniAssist dashboard</h1>
-            <p className="text-xs text-slate-500">Authorised staff only</p>
-          </div>
+    <div className="chat-backdrop grid min-h-full place-items-center p-4">
+      <form onSubmit={submit} className="w-full max-w-sm space-y-4 overflow-hidden rounded-3xl bg-white p-8 pt-0 shadow-xl ring-1 ring-slate-200">
+        <div className="knust-band -mx-8 mb-6" />
+        <img src="/knust-logo.png" alt="Kwame Nkrumah University of Science and Technology" className="mx-auto h-12 w-auto" />
+        <div className="text-center">
+          <h1 className="text-lg font-bold">UniAssist dashboard</h1>
+          <p className="text-xs text-slate-500">Authorised staff only</p>
         </div>
         <label className="block">
           <span className="text-sm font-medium">Email</span>
@@ -46,7 +45,7 @@ export default function Login() {
                  className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100" />
         </label>
         {error && <p className="text-sm text-red-600" role="alert">{error}</p>}
-        <button disabled={busy} className="w-full rounded-lg bg-brand-600 py-2.5 font-medium text-white hover:bg-brand-700 disabled:opacity-60">
+        <button disabled={busy} className="w-full rounded-full bg-brand-600 py-2.5 font-medium text-white hover:bg-brand-700 disabled:opacity-60">
           {busy ? 'Signing in…' : 'Sign in'}
         </button>
         <Link to="/" className="block text-center text-sm text-slate-500 hover:text-slate-700">← Back to the chat</Link>

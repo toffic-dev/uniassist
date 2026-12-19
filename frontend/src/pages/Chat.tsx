@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState, type FormEvent, type KeyboardEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { api, ApiError, type UserType } from '../api'
+import { ArrowIcon, CrestTile, MailIcon, PlusIcon, SendIcon } from '../components/Brand'
 import EnquiryForm from '../components/EnquiryForm'
 import MessageBubble, { type UIMessage } from '../components/MessageBubble'
 
@@ -69,7 +70,17 @@ export default function Chat() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth' }) }, [messages, busy])
+  useEffect(() => {
+    if (messages.length || busy) endRef.current?.scrollIntoView({ behavior: 'smooth' })
+  }, [messages, busy])
+
+  // Grow the input with its text, up to max-h-40
+  useEffect(() => {
+    const el = inputRef.current
+    if (!el) return
+    el.style.height = 'auto'
+    el.style.height = `${el.scrollHeight}px`
+  }, [input])
 
   function chooseUserType(t: UserType) {
     setUserType(t)
@@ -129,53 +140,62 @@ export default function Chat() {
   }
 
   return (
-    <div className="flex h-full flex-col">
+    <div className="chat-backdrop flex h-full flex-col">
       {/* Header */}
-      <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-4 py-3">
-          <div className="flex items-center gap-3">
-            <div className="grid h-10 w-10 place-items-center rounded-xl bg-brand-600 text-lg font-bold text-white" aria-hidden>U</div>
-            <div>
-              <h1 className="text-lg font-semibold leading-tight">UniAssist</h1>
-              <p className="text-xs text-slate-500">KNUST admissions &amp; student support assistant</p>
+      <header className="bg-gradient-to-r from-brand-800 via-brand-700 to-brand-600 text-white shadow-md">
+        <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-3">
+          <div className="flex min-w-0 items-center gap-3">
+            <CrestTile />
+            <div className="min-w-0">
+              <h1 className="text-lg font-bold leading-tight tracking-tight">UniAssist</h1>
+              <p className="truncate text-xs text-white/75">KNUST admissions &amp; student support</p>
             </div>
           </div>
-          <div className="flex items-center gap-1">
-            <button onClick={() => setEnquiryFor('')} className="rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100">
-              Ask staff
+          <div className="flex items-center gap-1.5">
+            <button onClick={() => setEnquiryFor('')}
+                    className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-medium text-white/90 hover:bg-white/10">
+              <MailIcon /> <span className="hidden sm:inline">Ask staff</span>
             </button>
             {messages.length > 0 && (
-              <button onClick={clearConversation} className="rounded-lg px-3 py-2 text-sm text-slate-600 hover:bg-slate-100" title="Clear conversation">
-                New chat
+              <button onClick={clearConversation} title="Clear conversation"
+                      className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-2 text-sm font-medium ring-1 ring-white/20 hover:bg-white/20">
+                <PlusIcon /> <span className="hidden sm:inline">New chat</span>
               </button>
             )}
           </div>
         </div>
+        <div className="knust-band-dark" />
       </header>
 
       {/* Conversation */}
       <main className="flex-1 overflow-y-auto">
-        <div className="mx-auto max-w-3xl space-y-5 px-4 py-6">
+        <div className="mx-auto max-w-3xl space-y-6 px-4 py-8">
           {messages.length === 0 && (
-            <section className="py-6 text-center">
-              <h2 className="text-2xl font-semibold text-slate-900">How can I help you today?</h2>
-              <p className="mx-auto mt-2 max-w-md text-slate-600">
-                Ask about entry requirements, applications, fees, registration, accommodation, ICT services or student support.
-                Answers come from official KNUST sources.
+            <section className="animate-rise pt-4 text-center">
+              <div className="mx-auto w-fit"><CrestTile size="lg" /></div>
+              <p className="mt-5 text-sm font-semibold uppercase tracking-[0.2em] text-brand-600">Akwaaba!</p>
+              <h2 className="mt-1 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">How can I help you today?</h2>
+              <p className="mx-auto mt-3 max-w-lg text-slate-600">
+                Ask about entry requirements, applications, fees, accommodation, ICT services, student support or
+                where to find places on campus. Answers come from official KNUST sources.
               </p>
-              <div className="mt-6 inline-flex rounded-xl bg-slate-100 p-1" role="tablist" aria-label="I am">
+
+              <div className="mt-7 inline-flex max-w-full rounded-full bg-white p-1 shadow-sm ring-1 ring-slate-200" role="tablist" aria-label="I am">
                 {USER_TYPES.map(t => (
                   <button key={t.value} role="tab" aria-selected={userType === t.value} onClick={() => chooseUserType(t.value)}
-                          className={`rounded-lg px-3 py-1.5 text-sm transition ${userType === t.value ? 'bg-white font-medium text-brand-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}`}>
+                          className={`whitespace-nowrap rounded-full px-2.5 py-2 text-xs font-medium transition sm:px-4 sm:text-sm ${userType === t.value
+                            ? 'bg-brand-600 text-white shadow' : 'text-slate-600 hover:text-brand-700'}`}>
                     {t.label}
                   </button>
                 ))}
               </div>
-              <div className="mx-auto mt-5 grid max-w-xl gap-2 sm:grid-cols-2">
+
+              <div className="mx-auto mt-6 grid max-w-2xl gap-3 sm:grid-cols-2">
                 {STARTERS[userType].map(q => (
                   <button key={q} onClick={() => send(q)}
-                          className="rounded-xl border border-slate-200 bg-white p-3 text-left text-sm text-slate-700 shadow-sm hover:border-brand-500 hover:text-brand-700">
-                    {q}
+                          className="group flex items-start justify-between gap-3 rounded-2xl bg-white p-4 text-left text-sm font-medium text-slate-700 shadow-sm ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:shadow-md hover:ring-brand-300">
+                    <span>{q}</span>
+                    <ArrowIcon className="mt-0.5 shrink-0 text-slate-300 transition group-hover:text-brand-600" />
                   </button>
                 ))}
               </div>
@@ -189,11 +209,11 @@ export default function Chat() {
 
           {busy && (
             <div className="flex gap-3" aria-live="polite" aria-label="UniAssist is typing">
-              <div className="grid h-8 w-8 place-items-center rounded-full bg-brand-100 text-sm font-bold text-brand-700" aria-hidden>U</div>
-              <div className="flex items-center gap-1 rounded-2xl rounded-tl-sm border border-slate-200 bg-white px-4 py-3">
-                <span className="typing-dot h-2 w-2 rounded-full bg-slate-400" />
-                <span className="typing-dot h-2 w-2 rounded-full bg-slate-400" />
-                <span className="typing-dot h-2 w-2 rounded-full bg-slate-400" />
+              <CrestTile size="sm" />
+              <div className="flex items-center gap-1.5 rounded-2xl rounded-tl-md bg-white px-4 py-3.5 shadow-sm ring-1 ring-slate-200">
+                <span className="typing-dot h-2 w-2 rounded-full bg-brand-600" />
+                <span className="typing-dot h-2 w-2 rounded-full bg-accent-500" />
+                <span className="typing-dot h-2 w-2 rounded-full bg-green-knust" />
               </div>
             </div>
           )}
@@ -201,24 +221,27 @@ export default function Chat() {
         </div>
       </main>
 
-      {/* Input */}
-      <footer className="border-t border-slate-200 bg-white">
-        <form onSubmit={onSubmit} className="mx-auto flex max-w-3xl items-end gap-2 px-4 pt-3">
+      {/* Composer */}
+      <footer className="px-4 pb-3">
+        <form onSubmit={onSubmit}
+              className="mx-auto flex max-w-3xl items-end gap-2 rounded-3xl bg-white p-2 pl-5 shadow-lg ring-1 ring-slate-200 focus-within:ring-2 focus-within:ring-brand-300">
           <label htmlFor="question" className="sr-only">Your question</label>
           <textarea id="question" ref={inputRef} rows={1} value={input} maxLength={MAX_LEN} disabled={busy}
                     onChange={e => setInput(e.target.value)} onKeyDown={onKeyDown}
-                    placeholder="Type your question…"
-                    className="max-h-40 min-h-[44px] flex-1 resize-none rounded-xl border border-slate-300 px-4 py-2.5 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100 disabled:bg-slate-50" />
+                    placeholder="Ask UniAssist anything about KNUST…"
+                    className="max-h-40 min-h-[40px] flex-1 resize-none bg-transparent py-2.5 text-[15px] placeholder:text-slate-400 focus:outline-none disabled:opacity-60" />
+          {input.length > MAX_LEN - 50 && <span className="self-center text-xs tabular-nums text-slate-400">{input.length}/{MAX_LEN}</span>}
           <button disabled={busy || !input.trim()} aria-label="Send"
-                  className="h-11 rounded-xl bg-brand-600 px-5 font-medium text-white hover:bg-brand-700 disabled:opacity-50">
-            Send
+                  className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-600 text-white shadow transition hover:bg-brand-700 disabled:bg-slate-200 disabled:text-slate-400 disabled:shadow-none">
+            <SendIcon />
           </button>
         </form>
-        <p className="mx-auto max-w-3xl px-4 pb-3 pt-1.5 text-[11px] leading-snug text-slate-500">
-          UniAssist is a student project and not an official KNUST office. Always confirm dates, fees and deadlines on the
-          linked official page. Don't share passwords, application numbers, financial or health details.
-          {input.length > MAX_LEN - 50 && <span className="ml-1 font-medium">{input.length}/{MAX_LEN}</span>}
-          <Link to="/admin" className="float-right text-slate-400 hover:text-slate-600">Staff</Link>
+        <p className="mx-auto mt-2 flex max-w-3xl items-start justify-between gap-4 px-2 text-[11px] leading-snug text-slate-500">
+          <span>
+            UniAssist is a student project, not an official KNUST office. Confirm dates, fees and deadlines on the linked
+            official page, and don't share passwords, application numbers, financial or health details.
+          </span>
+          <Link to="/admin" className="shrink-0 text-slate-400 hover:text-brand-700">Staff</Link>
         </p>
       </footer>
 
